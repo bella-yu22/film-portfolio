@@ -13,9 +13,9 @@
 
 ```sh
 npm ci
-pnpm lint
-pnpm typecheck
-pnpm build
+npm run lint
+npm run typecheck
+npm run build
 npm run dev -- --hostname 127.0.0.1
 ```
 
