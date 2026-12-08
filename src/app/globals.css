@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="forest"] {
+  --bg: #0b221a;
+  --surface: #102e24;
+  --surface-elevated: #163c2f;
+  --fg: #ffffff;
+  --muted: rgba(255, 255, 255, 0.68);
+  --accent: #d9ff70;
+  --accent-contrast: #0b221a;
+  --hairline: rgba(255, 255, 255, 0.16);
+  --hairline-strong: rgba(255, 255, 255, 0.38);
+  --scrim-top: rgba(11, 34, 26, 0.78);
+  --scrim-bottom: rgba(11, 34, 26, 0.92);
+}
+
+[data-theme="noir"] {
+  --bg: #080a09;
+  --surface: #121514;
+  --surface-elevated: #1b201e;
+  --fg: #ffffff;
+  --muted: rgba(255, 255, 255, 0.64);
+  --accent: #d9ff70;
+  --accent-contrast: #080a09;
+  --hairline: rgba(255, 255, 255, 0.15);
+  --hairline-strong: rgba(255, 255, 255, 0.36);
+  --scrim-top: rgba(8, 10, 9, 0.72);
+  --scrim-bottom: rgba(8, 10, 9, 0.88);
+}
+
+[data-theme="paper"] {
+  --bg: #f4f5f2;
+  --surface: #e8ebe6;
+  --surface-elevated: #dde2db;
+  --fg: #0b221a;
+  --muted: #3d564c;
+  --accent: #0b221a;
+  --accent-contrast: #ffffff;
+  --hairline: rgba(11, 34, 26, 0.16);
+  --hairline-strong: rgba(11, 34, 26, 0.36);
+  --scrim-top: rgba(11, 34, 26, 0.56);
+  --scrim-bottom: rgba(11, 34, 26, 0.84);
+}
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior: none;
+  transition: background-color 280ms var(--ease-out), color 280ms var(--ease-out);
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.font-display {
+  font-family: var(--font-display), "Barlow Condensed", Impact, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.typo-nav {
+  font-family: var(--font-display), sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.typo-display-xl {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.typo-display-lg {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+  transition: opacity 180ms var(--ease-out);
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.press-feedback {
+  transition: transform 140ms var(--ease-out), opacity 160ms var(--ease-out);
+}
+
+.press-feedback:active {
+  transform: scale(0.97);
+}
+
+@keyframes subtle-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.rec-dot {
+  animation: subtle-pulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean print layout for Resume PDF export */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0b0b0b !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-clean {
+    background: #ffffff !important;
+    color: #0b0b0b !important;
+    border-color: #d4d4d4 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}

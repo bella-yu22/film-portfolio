@@ -1,0 +1,556 @@
+{
+  "site": {
+    "brandName": "ELENA VANCE",
+    "tagline": "NARRATIVE & DOCUMENTARY FILMMAKER",
+    "locationLine": "Based in New York & London",
+    "defaultTheme": "forest",
+    "seoTitle": "ELENA VANCE — Film Director & Cinematographer",
+    "seoDescription": "Selected narrative shorts, documentary films, and visual essays by director and cinematographer Elena Vance.",
+    "copyright": "© 2026 ELENA VANCE. ALL RIGHTS RESERVED."
+  },
+  "films": [
+    {
+      "id": "film-01",
+      "slug": "the-quiet-distance",
+      "title": "THE QUIET DISTANCE",
+      "subtitle": "NARRATIVE SHORT FILM",
+      "category": "Narrative",
+      "year": "2025",
+      "duration": "18:42",
+      "role": "Writer & Director",
+      "posterUrl": "https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=2000&q=85",
+      "previewVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "previewDurationSeconds": 5,
+      "fullVideoUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "videoSourceType": "hls",
+      "logline": "Over a single winter night on a coastal ferry, two estranged siblings negotiate the sale of their late father's darkroom.",
+      "description": "Shot on location in northern Maine across seven sub-zero nights, The Quiet Distance examines memory as a chemical process — fragile, overexposed, and impossible to fix permanently. Using long static frames and sparse ambient sound design, the film traces the unspoken tension between two people who share a history but no longer share a language.",
+      "directorStatement": "I wanted the camera to behave like a patient bystander rather than an investigator. Every cut was delayed until the silence inside the room became heavier than the dialogue.",
+      "credits": [
+        {
+          "role": "Written & Directed by",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "Director of Photography",
+          "name": "Marcus Lin"
+        },
+        {
+          "role": "Produced by",
+          "name": "Clara Lindqvist, Jonah Mercer"
+        },
+        {
+          "role": "Edited by",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "Sound Design & Mix",
+          "name": "Hana Takahashi"
+        },
+        {
+          "role": "Original Score",
+          "name": "Nils Oberg"
+        },
+        {
+          "role": "Colorist",
+          "name": "Matteo Conti"
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Clermont-Ferrand International Short Film Festival",
+          "year": "2025",
+          "distinction": "Official Selection — International Competition"
+        },
+        {
+          "name": "Palm Springs International ShortFest",
+          "year": "2025",
+          "distinction": "Best Cinematography Nominee"
+        },
+        {
+          "name": "BFI London Film Festival",
+          "year": "2025",
+          "distinction": "Official Selection"
+        }
+      ],
+      "specs": {
+        "format": "4K DCP / HLS Adaptive Stream",
+        "aspectRatio": "2.39:1",
+        "camera": "ARRI Alexa Mini LF · Cooke Anamorphic",
+        "sound": "5.1 Surround / Stereo",
+        "color": "Color",
+        "language": "English"
+      },
+      "stills": [
+        "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "film-02",
+      "slug": "after-the-last-shift",
+      "title": "AFTER THE LAST SHIFT",
+      "subtitle": "FEATURETTE DOCUMENTARY",
+      "category": "Documentary",
+      "year": "2025",
+      "duration": "22:15",
+      "role": "Director & Cinematographer",
+      "posterUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=2000&q=85",
+      "previewVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "previewDurationSeconds": 5,
+      "fullVideoUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+      "videoSourceType": "hls",
+      "logline": "Inside a century-old municipal printing press in Pittsburgh during the final seventy-two hours before decommissioning.",
+      "description": "After the Last Shift is an observational portrait of five night-shift press operators dismantling the machines they maintained for thirty years. Stripped of voiceover narration, the film relies on mechanical rhythm, ink-stained choreography, and quiet breakroom conversations to document the passing of industrial craft.",
+      "directorStatement": "Rather than framing the closure as nostalgia, the film listens closely to the physical precision of work that leaves no digital trace.",
+      "credits": [
+        {
+          "role": "Directed & Shot by",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "Field Sound Recordist",
+          "name": "Devon Brooks"
+        },
+        {
+          "role": "Edited by",
+          "name": "Soraia Mendes"
+        },
+        {
+          "role": "Re-recording Mixer",
+          "name": "Hana Takahashi"
+        }
+      ],
+      "festivals": [
+        {
+          "name": "IDFA — International Documentary Film Festival Amsterdam",
+          "year": "2025",
+          "distinction": "Short Documentary Competition"
+        },
+        {
+          "name": "True/False Film Fest",
+          "year": "2025",
+          "distinction": "Official Selection"
+        }
+      ],
+      "specs": {
+        "format": "4K ProRes / HLS Stream",
+        "aspectRatio": "1.85:1",
+        "camera": "Sony FX6 · Leica R Primes",
+        "sound": "Stereo",
+        "color": "Color",
+        "language": "English"
+      },
+      "stills": [
+        "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "film-03",
+      "slug": "nocturne-in-amber",
+      "title": "NOCTURNE IN AMBER",
+      "subtitle": "EXPERIMENTAL VISUAL ESSAY",
+      "category": "Experimental",
+      "year": "2024",
+      "duration": "16:08",
+      "role": "Director",
+      "posterUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=2000&q=85",
+      "previewVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "previewDurationSeconds": 5,
+      "fullVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "videoSourceType": "mp4",
+      "logline": "Sodium-vapor streetlights across four European transit hubs dissolve into an atmospheric meditation on urban insomnia.",
+      "description": "Filmed exclusively on 16mm Kodak Vision3 500T and scanned at 4K, Nocturne in Amber documents the disappearing orange glow of sodium-vapor lighting as European cities transition to cold LED infrastructure. Accompanied by field recordings of late-night tramways and distant freight stations.",
+      "directorStatement": "Color temperature shapes how a city remembers its own nights. Once sodium vapor disappears, cinema loses an entire vocabulary of nocturnal warmth.",
+      "credits": [
+        {
+          "role": "Directed & Photographed by",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "16mm Lab Processing",
+          "name": "Kodak Film Lab London"
+        },
+        {
+          "role": "Sound Composition",
+          "name": "Lukas Weber"
+        }
+      ],
+      "festivals": [
+        {
+          "name": "International Film Festival Rotterdam (IFFR)",
+          "year": "2024",
+          "distinction": "Ammodo Tiger Short Nominee"
+        },
+        {
+          "name": "New York Film Festival",
+          "year": "2024",
+          "distinction": "Currents Program"
+        }
+      ],
+      "specs": {
+        "format": "16mm to 4K Digital Scan",
+        "aspectRatio": "1.66:1",
+        "camera": "Arriflex 416 · Zeiss Ultra 16",
+        "sound": "Stereo",
+        "color": "Color (16mm Film)",
+        "language": "No Dialogue"
+      },
+      "stills": [
+        "https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "film-04",
+      "slug": "glass-harbor",
+      "title": "GLASS HARBOR",
+      "subtitle": "NARRATIVE DRAMA",
+      "category": "Narrative",
+      "year": "2024",
+      "duration": "19:50",
+      "role": "Director & Editor",
+      "posterUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&q=85",
+      "previewVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "previewDurationSeconds": 5,
+      "fullVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "videoSourceType": "mp4",
+      "logline": "A marine acoustician monitoring whale migrations off the coast of Nova Scotia intercepts an unexplained distress pattern beneath the ice.",
+      "description": "Blending psychological chamber drama with austere maritime landscapes, Glass Harbor follows Dr. Naomi Sato during an isolated research rotation. As the hydrophone recordings grow increasingly rhythmic, the boundary between scientific observation and personal grief begins to fracture.",
+      "credits": [
+        {
+          "role": "Directed & Edited by",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "Screenplay",
+          "name": "Elena Vance, Owen Park"
+        },
+        {
+          "role": "Cinematography",
+          "name": "Marcus Lin"
+        },
+        {
+          "role": "Lead Cast",
+          "name": "Mina Sato, Thomas Kell"
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Toronto International Film Festival (TIFF)",
+          "year": "2024",
+          "distinction": "Short Cuts Official Selection"
+        },
+        {
+          "name": "SXSW Film & TV Festival",
+          "year": "2024",
+          "distinction": "Narrative Shorts"
+        }
+      ],
+      "specs": {
+        "format": "4K Digital",
+        "aspectRatio": "2.00:1",
+        "camera": "RED V-Raptor · Atlas Orion Anamorphic",
+        "sound": "5.1 Surround",
+        "color": "Color",
+        "language": "English / Japanese"
+      },
+      "stills": [
+        "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "film-05",
+      "slug": "monolith-fashion-film",
+      "title": "MONOLITH — FW25",
+      "subtitle": "COMMERCIAL & FASHION FILM",
+      "category": "Commercial",
+      "year": "2024",
+      "duration": "04:18",
+      "role": "Director",
+      "posterUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=2000&q=85",
+      "previewVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "previewDurationSeconds": 5,
+      "fullVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "videoSourceType": "mp4",
+      "logline": "Architectural movement meets brutalist concrete in an autumn campaign filmed across Zurich's abandoned grain silos.",
+      "description": "Commissioned for independent Milanese outerwear label Atelier Kōdō, Monolith strips away traditional commercial gloss in favor of stark monochrome geometry, kinetic Steadicam choreography, and percussive acoustic sound design.",
+      "credits": [
+        {
+          "role": "Director",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "Client",
+          "name": "Atelier Kōdō Milano"
+        },
+        {
+          "role": "Director of Photography",
+          "name": "Julian Reyes"
+        },
+        {
+          "role": "Movement Direction",
+          "name": "Camille Laurent"
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Berlin Commercial",
+          "year": "2024",
+          "distinction": "Shortlist — Best Cinematography"
+        },
+        {
+          "name": "Vimeo Staff Pick",
+          "year": "2024",
+          "distinction": "Featured Selection"
+        }
+      ],
+      "specs": {
+        "format": "4K Digital",
+        "aspectRatio": "1.85:1",
+        "camera": "ARRI Alexa 35 · Master Primes",
+        "sound": "Stereo",
+        "color": "Monochrome / Desaturated",
+        "language": "No Dialogue"
+      },
+      "stills": [
+        "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "film-06",
+      "slug": "letters-from-kobe",
+      "title": "LETTERS FROM KOBE",
+      "subtitle": "HYBRID DOCUMENTARY",
+      "category": "Documentary",
+      "year": "2023",
+      "duration": "15:34",
+      "role": "Writer, Director & DP",
+      "posterUrl": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=2000&q=85",
+      "previewVideoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+      "previewDurationSeconds": 5,
+      "fullVideoUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "videoSourceType": "hls",
+      "logline": "Archival cassette tapes mailed between Kobe and Seattle in 1995 guide a daughter's return to a port city rebuilt from memory.",
+      "description": "Combining newly digitized Super-8 home footage with contemporary 4K portraits of Kobe's waterfront architecture, Letters from Kobe constructs an epistolary documentary about migration, seismic rupture, and the persistence of recorded voices.",
+      "credits": [
+        {
+          "role": "Directed, Written & Shot by",
+          "name": "Elena Vance"
+        },
+        {
+          "role": "Archival Producer",
+          "name": "Kenji Morita"
+        },
+        {
+          "role": "Edited by",
+          "name": "Elena Vance"
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Busan International Film Festival",
+          "year": "2023",
+          "distinction": "Wide Angle Documentary"
+        },
+        {
+          "name": "DOC NYC",
+          "year": "2023",
+          "distinction": "Official Selection — Shorts"
+        }
+      ],
+      "specs": {
+        "format": "Super-8 & 4K Digital Hybrid",
+        "aspectRatio": "1.37:1 / 1.85:1",
+        "camera": "Beaulieu 4008 ZM II & Sony FX3",
+        "sound": "Stereo",
+        "color": "Color",
+        "language": "Japanese / English (EN Subtitles)"
+      },
+      "stills": [],
+      "featured": true
+    }
+  ],
+  "resume": {
+    "fullName": "ELENA VANCE",
+    "headline": "Film Director, Writer & Cinematographer",
+    "location": "New York, NY / London, UK",
+    "email": "hello@elenavancefilms.com",
+    "availability": "Available for narrative directing, documentary commissions, and cinematography worldwide.",
+    "statement": "Narrative and documentary filmmaker grounded in observational rigor, photochemical texture, and architectural framing. My work explores quiet human thresholds—industrial transitions, nocturnal landscapes, and the tactile weight of memory.",
+    "bio": [
+      "Elena Vance is an independent film director and cinematographer working across narrative shorts, long-form observational documentaries, and commissioned brand cinema.",
+      "Her films have premiered internationally at Clermont-Ferrand, IDFA, IFFR, TIFF, and the BFI London Film Festival. Trained in both analog 16mm cinematography and contemporary digital post-production, she approaches every production with disciplined visual restraint and close collaboration with sound designers and composers.",
+      "She is currently developing her debut narrative feature, Harboring Winter, supported by the Sundance Institute Documentary & Narrative Labs."
+    ],
+    "socials": [
+      {
+        "label": "Instagram",
+        "handle": "@elenavance.film",
+        "url": "https://instagram.com"
+      },
+      {
+        "label": "Vimeo",
+        "handle": "vimeo.com/elenavance",
+        "url": "https://vimeo.com"
+      },
+      {
+        "label": "IMDb",
+        "handle": "Elena Vance",
+        "url": "https://imdb.com"
+      },
+      {
+        "label": "Letterboxd",
+        "handle": "@elenavance",
+        "url": "https://letterboxd.com"
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "institution": "Columbia University School of the Arts",
+        "degree": "M.F.A. in Film Directing & Screenwriting",
+        "location": "New York, NY",
+        "period": "2021 — 2024",
+        "details": "Thesis film 'The Quiet Distance' awarded Faculty Honors in Directing & Cinematography."
+      },
+      {
+        "id": "edu-2",
+        "institution": "London Film School",
+        "degree": "Summer Intensive in 16mm & 35mm Cinematography",
+        "location": "London, UK",
+        "period": "2022",
+        "details": "Focus on tungsten lighting ratios, photochemical grading, and Steadicam operating."
+      },
+      {
+        "id": "edu-3",
+        "institution": "University of California, Berkeley",
+        "degree": "B.A. in Film & Media Studies (High Distinction)",
+        "location": "Berkeley, CA",
+        "period": "2017 — 2021"
+      }
+    ],
+    "experience": [
+      {
+        "id": "exp-1",
+        "role": "Independent Director & Cinematographer",
+        "organization": "Freelance / Studio Vance",
+        "location": "New York & Europe",
+        "period": "2023 — Present",
+        "highlights": [
+          "Directed and shot 6 narrative shorts, documentaries, and fashion films ranging from 4 to 22 minutes.",
+          "Managed international micro-budget and mid-budget crews (8–35 crew members) across the US, UK, Italy, and Japan.",
+          "Delivered theatrical 4K DCP masters alongside adaptive HLS streaming masters for global festival screenings."
+        ]
+      },
+      {
+        "id": "exp-2",
+        "role": "Director of Photography (Second Unit) & Camera Operator",
+        "organization": "Northlight Pictures",
+        "location": "New York, NY",
+        "period": "2022 — 2024",
+        "highlights": [
+          "Operated ARRI Alexa Mini LF and Sony Venice systems on three independent feature productions.",
+          "Collaborated with production designers and colorists to establish pre-production LUT pipelines."
+        ]
+      },
+      {
+        "id": "exp-3",
+        "role": "Lead Assistant Editor & Color Assistant",
+        "organization": "Framehouse Post",
+        "location": "London, UK",
+        "period": "2021 — 2022",
+        "highlights": [
+          "Conformed multi-camera documentary timelines and managed DaVinci Resolve finishing workflows.",
+          "Prepared festival deliverables, closed captions, and sound stems for broadcast and theatrical release."
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "aw-1",
+        "year": "2025",
+        "title": "Official Selection — International Competition",
+        "festival": "Clermont-Ferrand Short Film Festival",
+        "filmTitle": "The Quiet Distance"
+      },
+      {
+        "id": "aw-2",
+        "year": "2025",
+        "title": "Short Documentary Competition",
+        "festival": "IDFA Amsterdam",
+        "filmTitle": "After the Last Shift"
+      },
+      {
+        "id": "aw-3",
+        "year": "2024",
+        "title": "Ammodo Tiger Short Nominee",
+        "festival": "International Film Festival Rotterdam",
+        "filmTitle": "Nocturne in Amber"
+      },
+      {
+        "id": "aw-4",
+        "year": "2024",
+        "title": "Short Cuts Official Selection",
+        "festival": "Toronto International Film Festival (TIFF)",
+        "filmTitle": "Glass Harbor"
+      },
+      {
+        "id": "aw-5",
+        "year": "2024",
+        "title": "Vimeo Staff Pick",
+        "festival": "Vimeo Curated",
+        "filmTitle": "Monolith — FW25"
+      }
+    ],
+    "skills": [
+      {
+        "id": "sk-1",
+        "label": "Camera & Film Formats",
+        "items": [
+          "ARRI Alexa Mini LF / Alexa 35",
+          "RED V-Raptor",
+          "Sony FX6 / Venice",
+          "Arriflex 416 (16mm)",
+          "Cooke & Zeiss Primes"
+        ]
+      },
+      {
+        "id": "sk-2",
+        "label": "Post-Production & Finishing",
+        "items": [
+          "DaVinci Resolve Studio (Color & Conform)",
+          "Adobe Premiere Pro",
+          "Avid Media Composer",
+          "FFmpeg / HLS Mastering",
+          "4K DCP Authoring"
+        ]
+      },
+      {
+        "id": "sk-3",
+        "label": "Directing & Production",
+        "items": [
+          "Screenwriting",
+          "Casting & Actor Direction",
+          "Observational Documentary",
+          "Shotlisting & Pre-Vis",
+          "Festival Strategy"
+        ]
+      }
+    ],
+    "languages": [
+      "English (Native)",
+      "French (Conversational)",
+      "Japanese (Basic)"
+    ],
+    "representation": "Direct inquiries & commercial representation: hello@elenavancefilms.com"
+  },
+  "updatedAt": "2026-12-08T07:11:51.205Z"
+}

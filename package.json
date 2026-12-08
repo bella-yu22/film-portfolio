@@ -1,0 +1,37 @@
+{
+  "name": "film-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "build:cloudflare": "opennextjs-cloudflare build",
+    "preview": "opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare deploy"
+  },
+  "dependencies": {
+    "hls.js": "^1.5.18",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.15",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "eslint": "8.57.1",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "^4.0.15",
+    "typescript": "^5.8.2",
+    "@opennextjs/cloudflare": "1.20.20",
+    "wrangler": "4.172.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
